@@ -1,6 +1,7 @@
 import React from 'react'
 import '../../styles/landingPage/ourStory.scss'
 import storyImage from '../../assets/ourStory.svg'
+import { Star } from 'lucide-react'
 
 const OurStory = () => {
   return (
@@ -21,6 +22,23 @@ const OurStory = () => {
                     Our app is built for how you actually live –– quick, mobile, and style-first. Whether you're dressing for an Owambe, an office presentation, or a casual weekend. 
                     Fashionbird has the look.
                 </p>
+
+                <div className="analysis">
+                    <div className="users">
+                        <h2>500,000+</h2>
+                        <p>App users</p>
+                    </div>
+
+                    <div className="brands">
+                        <h2>200+</h2>
+                        <p>Locl fashion brands</p>
+                    </div>
+
+                    <div className="rating">
+                        <h2>4.9 <Star/></h2>
+                        <p>Average rating</p>
+                    </div>
+                </div>
             </div>
             <div className='story-image'>
                 <img src={storyImage} alt="" />

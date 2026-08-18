@@ -7,6 +7,7 @@ import Hero from './components/landingPage/Hero'
 import Features from './components/landingPage/Features'
 import AppDemo from './components/landingPage/AppDemo'
 import OurStory from './components/landingPage/OurStory'
+import SimpleSteps from './components/landingPage/SimpleSteps'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -19,6 +20,7 @@ function App() {
         <Features/>
         <AppDemo/>
         <OurStory/>
+        <SimpleSteps/>
       </div>
     </>
   )
