@@ -1,0 +1,40 @@
+.features-row{
+    background-color: hsla(6, 71%, 97%, 0.1);
+    padding: 64px 128px;
+
+    .header{
+        text-align: center;
+
+        p{
+            color: #C1442E;
+        }
+
+        h2{
+            font-size: 44px;
+            padding: 20px 0px;
+            border: 2px solid green;
+        }
+    }
+
+    .feature-grid{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+
+        div{
+            border: 2px solid purple;
+            background: #FDF4F3;
+            border-radius: 10px;
+            padding: 16px;
+
+            .tag{
+                background: linear-gradient(#B03E2A, #6A2519, #511D13);
+                color: #ffffff;
+                padding: 12px;
+                width: 50px;
+                height: 50px;
+                border-radius: 8px;
+            }
+        }
+    }
+}

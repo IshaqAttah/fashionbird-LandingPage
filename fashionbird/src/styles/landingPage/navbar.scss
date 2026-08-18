@@ -1,0 +1,71 @@
+.nav-bar-row{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    border: 2px solid red;
+    background: #ffffff;
+    padding: 16px 128px;
+
+    .logo-and-users{
+        display: flex;
+        gap: 15px;
+        align-items: center;
+
+        h2{color: #C1442E;}
+
+        .toggle-user{
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            padding: 5px 8px;
+            border-radius: 50px;
+
+            button{
+                background: #fff;
+                border: none;
+                color: #C1442E;
+            }
+
+            .customer, .vendor{
+                display: flex;
+                align-items: center;
+                gap: 5px;
+            }
+            .vendor{
+                color: #B0B0B0;
+            }
+        }
+    }
+
+    .btns{
+        justify-content: end;
+        display: flex;
+        gap: 15px;
+
+        .pageBtns{
+            display: flex;
+            gap: 10px;
+            
+            button{
+                background-color: #fff;
+                border: none;
+                color: #B0B0B0;
+            }
+        }
+
+        .get-app{
+            background: #C1442E;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            padding: 10px 35px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+
+            img{
+                color: #ffffff;
+            }
+        }
+    }
+}
