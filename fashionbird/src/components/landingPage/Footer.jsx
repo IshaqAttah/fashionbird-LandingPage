@@ -8,7 +8,7 @@ const Footer = () => {
   return (
     <>
         <div className="footer-row">
-            <div>
+            <div className='footer-grid'>
                 <div className="fashionbird">
                     <h2>Fashionbird</h2>
                     <p className='greyText'>Fashion that fits your life.</p>
@@ -22,8 +22,10 @@ const Footer = () => {
 
                 <div className="socials">
                     <button><ArrowUpIcon/></button>
-                    <img src={ig} alt="" />
-                    <img src={X} alt="" />
+                    <div>
+                        <img src={ig} alt="" />
+                        <img src={X} alt="" />
+                    </div>
                 </div>
             </div>
 
