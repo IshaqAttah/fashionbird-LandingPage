@@ -1,0 +1,42 @@
+.download-row{
+    padding: 64px 128px;
+    background: linear-gradient(#1A1A1A, #2D1208, );
+    color: #ffffff;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    .download-writeup{
+        .get-the-app{
+            color: #C1442E;
+        }
+
+        .barcode-scan{
+            .barcode{
+                width: 160px;
+            }
+        }
+
+        .greyText{
+            color: #B0B0B0;
+        }
+
+        .apple-and-appstore{
+            display: flex;
+            gap: 16px;
+
+            .apple, .appstore{
+                background: #ffffff;
+                padding: 16px;
+                width: 220px;
+                color: #1A1A1A;
+                display: flex;
+                gap: 16px;
+                border-radius: 16px;
+
+                img{
+                    width: 32px;
+                }
+            }
+        }
+    }
+}
