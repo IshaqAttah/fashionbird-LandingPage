@@ -1,6 +1,6 @@
 .simple-steps-row{
     background-color: hsla(6, 71%, 97%, 0.1);
-    padding: 64px 128px;
+    padding: 88px 128px;
 
     .header{
         text-align: center;
@@ -11,7 +11,7 @@
 
         h1{
             font-size: 44px;
-            padding: 10px 0 0;
+            padding: 12px 0;
         }
     }
 
@@ -19,18 +19,19 @@
         display: grid;
         grid-template-columns: repeat(3, 1fr);
         gap: 40px;
-        padding: 48px 120px;
-        border: 2px solid darkcyan;
-
+        padding: 56px 120px 28px;
+        
         div{
+            position: relative;
             text-align: center;
-            padding: 0 20px;
+            padding: 0 16px;
 
-            span{
+            .num{
                 background: #C1442E;
                 color: #ffffff;
                 padding: 15px 20px;
                 border-radius: 50%;
+                font-weight: 600;
             }
 
             h3{
@@ -38,7 +39,16 @@
             }
 
             p{
-                color: #B0B0B0
+                color: #737373
+            }
+
+            .line{
+                position: absolute;
+                border-top: 1.5px solid #B0B0B0;
+                margin: 20px 0;
+                width: 68px;
+                top: -8px;
+                right: -56px;
             }
         }
     }
