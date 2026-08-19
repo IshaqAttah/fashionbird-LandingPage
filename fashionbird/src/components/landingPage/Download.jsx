@@ -16,7 +16,7 @@ const Download = () => {
                     Download Fshionbird. Fashion that 
                     <br /> fits in your pocket.
                 </h1>
-                <p className='greyText'>
+                <p className='free greyText'>
                     Free to download. Exclusive app deals. Virtual Try-on. All yours.
                 </p>
 
@@ -43,9 +43,9 @@ const Download = () => {
                     </div>
                 </div>
             </div>
-            <div className='dowload-image'>
+            <div className='download-image'>
                 <img src={downloadApp2} alt="" />
-                <img src={downloadApp1} alt="" />
+                <img src={downloadApp1} alt="" className='image-two'/>
             </div>
         </div>
     </>
