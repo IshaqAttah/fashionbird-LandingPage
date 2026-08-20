@@ -8,34 +8,34 @@ const OurStory = () => {
     <>
         <div className="our-story-row">
             <div className='story-writeup'>
-                <p>OUR STORY</p>
+                <p className='brickColor'>OUR STORY</p>
                 <h1>
-                    Born in <span>Africa</span>. 
+                    Born in <span className='brickColor'>Africa</span>. 
                     Built for every fashion lovers.
                 </h1>
                 <p>
-                    Fashionbird was founded with one belief –– that every African deserves access to premium, culturally rooted fashion, delivered fast and styled perfectly for them. 
+                    Fashionbird was founded with one belief — that every African deserves access to premium, culturally rooted fashion, delivered fast and styled perfectly for them. 
                     From hand-stiched Agbada sets to contemporary Ankara fits, we connect you to the best local tailors and fashion brands, all from your phone.
                 </p>
 
                 <p>
-                    Our app is built for how you actually live –– quick, mobile, and style-first. Whether you're dressing for an Owambe, an office presentation, or a casual weekend. 
+                    Our app is built for how you actually live — quick, mobile, and style-first. Whether you're dressing for an Owambe, an office presentation, or a casual weekend. 
                     Fashionbird has the look.
                 </p>
 
                 <div className="analysis">
                     <div className="users">
-                        <h2>500,000+</h2>
+                        <h2 className='brickColor'>500,000+</h2>
                         <p>App users</p>
                     </div>
 
                     <div className="brands">
-                        <h2>200+</h2>
+                        <h2 className='brickColor'>200+</h2>
                         <p>Locl fashion brands</p>
                     </div>
 
                     <div className="rating">
-                        <h2>4.9 <Star/></h2>
+                        <h2 className='brickColor star'>4.9 <Star fill='#C1442E'/></h2>
                         <p>Average rating</p>
                     </div>
                 </div>
