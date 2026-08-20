@@ -6,17 +6,63 @@
     width: 100%;
     height: 100%;
 
-    .herowriteup{
-        border: 1px solid red;
+    .hero-writeup{
+        .brickColor{
+            color: #831919;
+        }
+
+        p{
+            color: #737373;
+            font-size: 14px;
+        }
+
+        h1{
+            font-size: 48px;
+            padding: 32px 0;
+        }
+
+        .apple-and-appstore{
+            display: flex;
+            gap: 16px;
+            padding: 48px 0;
+
+            .apple, .appstore{
+                background: #ffffff;
+                padding: 16px;
+                width: 220px;
+                color: #1A1A1A;
+                display: flex;
+                gap: 16px;
+                border-radius: 16px;
+
+                img{
+                    width: 32px;
+                }
+            }
+
+        }
+        
+        .rating{
+            display: flex;
+            gap: 12px;
+            font-size: 12px;
+            color: #737373;
+
+            .dot{
+                background: #22C55E;
+                height: 12px;
+                width: 12px;
+                border-radius: 50%;
+                align-self: center;
+            }
+        }
     }
 
     .hero-image{
         display: flex;
         justify-content: end;
-        border: 1px solid blue;
         img{
             width: 450px;
-            border: 1px solid orange;
         }
     }
 }
