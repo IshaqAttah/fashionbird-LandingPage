@@ -1,5 +1,5 @@
 import React from 'react'
-import '../styles/customerLandingPage/navbar.scss'
+import '../styles/navbar.scss'
 import { ArrowRightIcon, Store, Users } from 'lucide-react'
 
 const NavBar = ({onUser, currentUser}) => {
@@ -11,12 +11,10 @@ const NavBar = ({onUser, currentUser}) => {
 
   return (
     <>
-        <div className='nav-bar-row'>
+        <div className={`nav-bar-row ${currentUser}`}>
             <div className='logo-and-users'>
-                <h2>Fashionbird</h2>
-                <div className='toggle-user'>
-                    {/* <button className='customer'><Users size={13}/> Customer</button>
-                    <button className='vendor'><Store size={13}/> For Vendors</button> */}
+                <h2 className='fashionbird'>Fashionbird</h2>
+                <div className={`toggle-user ${currentUser}`}>
 
                     {[{user: 'customer',content:'Customer', tag: 'Users'}, {user: 'vendor',content: 'For Vendors', tag: 'Store'}]
                     .map(f => {
@@ -34,13 +32,13 @@ const NavBar = ({onUser, currentUser}) => {
             </div>
 
             <div className='btns'>
-                <div className='pageBtns'>
+                <div className={`pageBtns ${currentUser}`}>
                     <button>Features</button>
                     <button>How it works</button>
                     <button>Download</button>
                 </div>
 
-                <button className='get-app'>Get the App <ArrowRightIcon size={15}/></button>
+                <button className='get-app'>{currentUser === 'customer' ? 'Get the App' : 'Download Vendor App'} <ArrowRightIcon size={15}/></button>
             </div>
         </div>
     </>

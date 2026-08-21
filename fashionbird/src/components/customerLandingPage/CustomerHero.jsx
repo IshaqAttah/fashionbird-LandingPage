@@ -1,5 +1,5 @@
 import React from 'react'
-import '../../styles/customerLandingPage/hero.scss'
+import '../../styles/customerLandingPage/customerHero.scss'
 import appImage from '../../assets/Container.svg'
 import CustomerMarqueeStrip from './CustomerMarqueeStrip'
 import appleIcon from '../../assets/icons/appleIcon.svg'
@@ -8,7 +8,7 @@ import appStoreIcon from '../../assets/icons/appStoreIcon.svg'
 const CustomerHero = () => {
   return (
     <>
-        <div className='hero-row'>
+        <div className='customer-hero-row'>
             <div className='hero-writeup'>
                 <p className='brickColor'>Nigeria's #1 Fashion App</p>
                 <h1>

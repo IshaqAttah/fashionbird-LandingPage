@@ -1,6 +1,6 @@
 import { Heart, MapPin, Shirt, Sparkles, Tag, Zap } from 'lucide-react'
 import React from 'react'
-import '../../styles/customerLandingPage/features.scss'
+import '../../styles/customerLandingPage/customerFeatures.scss'
 
 const CustomerFeatures = () => {
   return (

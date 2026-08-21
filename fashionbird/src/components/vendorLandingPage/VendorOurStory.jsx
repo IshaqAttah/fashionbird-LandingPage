@@ -1,5 +1,5 @@
 import React from 'react'
-import '../../styles/vendorLandingPage/ourStory.scss'
+import '../../styles/vendorLandingPage/vendorOurStory.scss'
 import storyImage from '../../assets/ourStory.svg'
 import { Star } from 'lucide-react'
 

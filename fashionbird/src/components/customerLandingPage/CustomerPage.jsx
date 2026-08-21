@@ -1,5 +1,5 @@
 import React from 'react'
-import CustomerHero from './CustomerHero'
+import CustomerHero from './CustomerHero.jsx'
 import CustomerFeatures from './CustomerFeatures'
 import CustomerAppDemo from './CustomerAppDemo'
 import CustomerOurStory from './CustomerOurStory'

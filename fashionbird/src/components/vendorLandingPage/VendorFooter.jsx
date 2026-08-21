@@ -1,5 +1,5 @@
 import React from 'react'
-import '../../styles/vendorLandingPage/footer.scss'
+import '../../styles/vendorLandingPage/vendorFooter.scss'
 import { ArrowUpIcon } from 'lucide-react'
 import ig from '../../assets/icons/Ig.svg'
 import X from '../../assets/icons/X.svg'

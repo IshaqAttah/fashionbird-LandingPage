@@ -1,5 +1,5 @@
 import React from 'react'
-import '../../styles/vendorLandingPage/simpleSteps.scss'
+import '../../styles/vendorLandingPage/vendorSimpleSteps.scss'
 
 const VendorSimpleSteps = () => {
   return (

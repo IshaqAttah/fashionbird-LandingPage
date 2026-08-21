@@ -1,5 +1,5 @@
 import React from 'react'
-import '../../styles/customerLandingPage/download.scss'
+import '../../styles/customerLandingPage/customerDownload.scss'
 import downloadApp1 from '../../assets/downloadApp_1.svg'
 import downloadApp2 from '../../assets/downloadApp_2.svg'
 import barcode from '../../assets/barcode.svg'

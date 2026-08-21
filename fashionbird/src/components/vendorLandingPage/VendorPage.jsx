@@ -10,12 +10,6 @@ import VendorFooter from './VendorFooter'
 const VendorPage = () => {
   return (
     <div>
-        {/* <VendorHe */}
-        
-        <div>
-            Hello world!!!
-        </div>
-
         <VendorHero/>
         <VendorFeatures/>
         <VendorAppDemo/>

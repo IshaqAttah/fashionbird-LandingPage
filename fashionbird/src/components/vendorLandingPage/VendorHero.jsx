@@ -1,5 +1,5 @@
 import React from 'react'
-import '../../styles/vendorLandingPage/hero.scss'
+import '../../styles/vendorLandingPage/vendorHero.scss'
 import appImage from '../../assets/Container.svg'
 import MarqueeStrip from './VendorMarqueeStrip'
 import appleIcon from '../../assets/icons/appleIcon.svg'
@@ -8,16 +8,15 @@ import appStoreIcon from '../../assets/icons/appStoreIcon.svg'
 const VendorHero = () => {
   return (
     <>
-        <div className='hero-row'>
+        <div className='vendor-hero-row'>
             <div className='hero-writeup'>
                 <p className='brickColor'>Nigeria's #1 Fashion App</p>
                 <h1>
-                    Fashion that fits your life — 
-                    shop smarter on the <span className='brickColor'>Fashionbird</span> app.
+                    Manage your <br /> Fashionbird store from <span className='blushColor'>anywhere.</span>
                 </h1>
-                <p>Exclusive app-only deals, faster checkout, 
-                    live delivery tracking, and Virtual Try-On
-                        — all in your pocket.</p>
+                <p>The Fashionbird Vendor app lets you snap and upload products, 
+                    respond to orders, update inventory, and track deliveries 
+                    — all from your phone, without opening a laptop.</p>
                 <div className="apple-and-appstore">
                     <div className="apple">
                         <img src={appleIcon} alt="apple icon" />
