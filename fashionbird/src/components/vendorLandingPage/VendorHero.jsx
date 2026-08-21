@@ -1,5 +1,5 @@
 import React from 'react'
-import '../../styles/landingPage/hero.scss'
+import '../../styles/vendorLandingPage/hero.scss'
 import appImage from '../../assets/Container.svg'
 import MarqueeStrip from './VendorMarqueeStrip'
 import appleIcon from '../../assets/icons/appleIcon.svg'

@@ -1,5 +1,5 @@
 import React from 'react'
-import '../../styles/landingPage/appDemo.scss'
+import '../../styles/vendorLandingPage/appDemo.scss'
 import appDemo from '../../assets/appDemo.svg'
 
 const VendorAppDemo = () => {
