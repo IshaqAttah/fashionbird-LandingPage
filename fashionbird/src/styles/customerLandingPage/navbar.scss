@@ -22,15 +22,16 @@
             button{
                 background: #ffffff;
                 border: none;
-                color: #C1442E;
-            }
-
-            .customer, .vendor{
                 display: flex;
                 align-items: center;
                 gap: 4px;
             }
-            .vendor{
+            
+            .customer, .vendor{
+                color: #C1442E;
+            }
+            
+            .greyColor{
                 color: #B0B0B0;
             }
         }

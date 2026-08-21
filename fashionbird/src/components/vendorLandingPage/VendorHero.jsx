@@ -1,11 +1,11 @@
 import React from 'react'
 import '../../styles/landingPage/hero.scss'
 import appImage from '../../assets/Container.svg'
-import MarqueeStrip from './MarqueeStrip'
+import MarqueeStrip from './VendorMarqueeStrip'
 import appleIcon from '../../assets/icons/appleIcon.svg'
 import appStoreIcon from '../../assets/icons/appStoreIcon.svg'
 
-const Hero = () => {
+const VendorHero = () => {
   return (
     <>
         <div className='hero-row'>
@@ -53,4 +53,4 @@ const Hero = () => {
   )
 }
 
-export default Hero
+export default VendorHero

@@ -1,7 +1,7 @@
 import React from 'react'
-import '../../styles/landingPage/simpleSteps.scss'
+import '../../styles/customerLandingPage/simpleSteps.scss'
 
-const SimpleSteps = () => {
+const CustomerSimpleSteps = () => {
   return (
     <>
         <div className="simple-steps-row">
@@ -36,4 +36,4 @@ const SimpleSteps = () => {
   )
 }
 
-export default SimpleSteps
+export default CustomerSimpleSteps

@@ -1,9 +1,9 @@
 import React from 'react'
-import '../../styles/landingPage/ourStory.scss'
+import '../../styles/customerLandingPage/ourStory.scss'
 import storyImage from '../../assets/ourStory.svg'
 import { Star } from 'lucide-react'
 
-const OurStory = () => {
+const CustomerOurStory = () => {
   return (
     <>
         <div className="our-story-row">
@@ -48,4 +48,4 @@ const OurStory = () => {
   )
 }
 
-export default OurStory
+export default CustomerOurStory

@@ -2,7 +2,7 @@ import React from 'react'
 import '../../styles/landingPage/appDemo.scss'
 import appDemo from '../../assets/appDemo.svg'
 
-const AppDemo = () => {
+const VendorAppDemo = () => {
   return (
     <>
         <div className="app-demo-row">
@@ -13,4 +13,4 @@ const AppDemo = () => {
   )
 }
 
-export default AppDemo
+export default VendorAppDemo

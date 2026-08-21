@@ -1,10 +1,10 @@
 import React from 'react'
-import '../../styles/landingPage/footer.scss'
+import '../../styles/customerLandingPage/footer.scss'
 import { ArrowUpIcon } from 'lucide-react'
 import ig from '../../assets/icons/Ig.svg'
 import X from '../../assets/icons/X.svg'
 
-const Footer = () => {
+const CustomerFooter = () => {
   return (
     <>
         <div className="footer-row">
@@ -37,4 +37,4 @@ const Footer = () => {
   )
 }
 
-export default Footer
+export default CustomerFooter

@@ -4,7 +4,7 @@ import { ArrowUpIcon } from 'lucide-react'
 import ig from '../../assets/icons/Ig.svg'
 import X from '../../assets/icons/X.svg'
 
-const Footer = () => {
+const VendorFooter = () => {
   return (
     <>
         <div className="footer-row">
@@ -37,4 +37,4 @@ const Footer = () => {
   )
 }
 
-export default Footer
+export default VendorFooter

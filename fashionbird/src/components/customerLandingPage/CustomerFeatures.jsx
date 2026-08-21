@@ -1,8 +1,8 @@
 import { Heart, MapPin, Shirt, Sparkles, Tag, Zap } from 'lucide-react'
 import React from 'react'
-import '../../styles/landingPage/features.scss'
+import '../../styles/customerLandingPage/features.scss'
 
-const Features = () => {
+const CustomerFeatures = () => {
   return (
     <>
         <div className='features-row'>
@@ -52,4 +52,4 @@ const Features = () => {
   )
 }
 
-export default Features
+export default CustomerFeatures

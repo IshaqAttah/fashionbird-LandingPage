@@ -1,11 +1,11 @@
 import React from 'react'
-import '../../styles/landingPage/hero.scss'
+import '../../styles/customerLandingPage/hero.scss'
 import appImage from '../../assets/Container.svg'
-import MarqueeStrip from './MarqueeStrip'
+import CustomerMarqueeStrip from './CustomerMarqueeStrip'
 import appleIcon from '../../assets/icons/appleIcon.svg'
 import appStoreIcon from '../../assets/icons/appStoreIcon.svg'
 
-const Hero = () => {
+const CustomerHero = () => {
   return (
     <>
         <div className='hero-row'>
@@ -48,9 +48,9 @@ const Hero = () => {
             </div>
 
         </div>
-        <MarqueeStrip/>
+        <CustomerMarqueeStrip/>
     </>
   )
 }
 
-export default Hero
+export default CustomerHero

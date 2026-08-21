@@ -1,7 +1,7 @@
 import { Star } from 'lucide-react';
 import React from 'react'
 
-const MarqueeStrip = () => {
+const CustomerMarqueeStrip = () => {
 
     const marqueeItems = [
         "50,000 App Downloads",
@@ -37,4 +37,4 @@ const MarqueeStrip = () => {
   )
 }
 
-export default MarqueeStrip
+export default CustomerMarqueeStrip
