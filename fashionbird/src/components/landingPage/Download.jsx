@@ -13,7 +13,7 @@ const Download = () => {
             <div className='download-writeup'>
                 <p className='get-the-app'>GET THE APP</p>
                 <h1>
-                    Download Fshionbird. Fashion that 
+                    Download Fashionbird. Fashion that 
                     <br /> fits in your pocket.
                 </h1>
                 <p className='free greyText'>

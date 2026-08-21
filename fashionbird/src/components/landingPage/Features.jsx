@@ -12,39 +12,39 @@ const Features = () => {
             </div>
             <div className="feature-grid">
                 <div className='app-only'>
-                    <Tag className="tag"/>
+                    <Tag className="feature-icon"/>
                     <h3>App-only deals</h3>
                     <p>Get exclusive discounts and flash sales only available on the mobile app.</p>
                 </div>
 
                 <div className="instant-checkout">
-                    <Zap className="tag"/>
+                    <Zap className="feature-icon"/>
                     <h3>Instant checkout</h3>
                     <p>Save your address and payment details for one-tap ordering.</p>
                 </div>
 
                 <div className="virtual-try-on">
-                    <Shirt className="tag"/>
+                    <Shirt className="feature-icon"/>
                     <h3>Virtual Try-on</h3>
                     <p>See how outfits look on your body before you buy</p>
                 </div>
 
                 <div className="delivery-tracking">
-                    <MapPin className="tag"/>
+                    <MapPin className="feature-icon"/>
                     <h3>Live delivery tracking</h3>
                     <p>Know exactly where your order is, minute by minute.</p>
                 </div>
 
                 <div className="personal-wardrobe">
-                    <Heart className="tag"/>
+                    <Heart className="feature-icon"/>
                     <h3>Personal wardrobe</h3>
-                    <p>Save looks, build wishlists, and shop your saved etyles later.</p>
+                    <p>Save looks, build wishlists, and shop your saved styles later.</p>
                 </div>
                 
                 <div className="ai-style">
-                    <Sparkles className="tag"/>
+                    <Sparkles className="feature-icon"/>
                     <h3>AI style assistant</h3>
-                    <p>Chat with our AI to get outfit recommendations tailorde to you.</p>
+                    <p>Chat with our AI to get outfit recommendations tailored to you.</p>
                 </div>
             </div>
         </div>

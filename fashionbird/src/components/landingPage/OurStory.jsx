@@ -15,7 +15,7 @@ const OurStory = () => {
                 </h1>
                 <p>
                     Fashionbird was founded with one belief — that every African deserves access to premium, culturally rooted fashion, delivered fast and styled perfectly for them. 
-                    From hand-stiched Agbada sets to contemporary Ankara fits, we connect you to the best local tailors and fashion brands, all from your phone.
+                    From hand-stitched Agbada sets to contemporary Ankara fits, we connect you to the best local tailors and fashion brands, all from your phone.
                 </p>
 
                 <p>
@@ -31,7 +31,7 @@ const OurStory = () => {
 
                     <div className="brands">
                         <h2 className='brickColor'>200+</h2>
-                        <p>Locl fashion brands</p>
+                        <p>Local fashion brands</p>
                     </div>
 
                     <div className="rating">

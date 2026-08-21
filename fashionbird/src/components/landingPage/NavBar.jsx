@@ -10,8 +10,8 @@ const NavBar = () => {
             <div className='logo-and-users'>
                 <h2>Fashionbird</h2>
                 <div className='toggle-user'>
-                    <button className='customer'><Users size={13}/> customer</button>
-                    <button className='vendor'><Store size={13}/> For vendor</button>
+                    <button className='customer'><Users size={13}/> Customer</button>
+                    <button className='vendor'><Store size={13}/> For Vendors</button>
                 </div>
             </div>
 

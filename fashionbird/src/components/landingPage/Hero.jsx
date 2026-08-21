@@ -20,7 +20,7 @@ const Hero = () => {
                         — all in your pocket.</p>
                 <div className="apple-and-appstore">
                     <div className="apple">
-                        <img src={appleIcon} alt="" />
+                        <img src={appleIcon} alt="apple icon" />
                         <div>
                             <p>Download on the</p>
                             <h3>App Store</h3>
@@ -28,7 +28,7 @@ const Hero = () => {
                     </div>
 
                     <div className="appstore">
-                        <img src={appStoreIcon} alt="" />
+                        <img src={appStoreIcon} alt="Google store icon" />
                         <div>
                             <p>Get it on</p>
                             <h3>Google Play</h3>
@@ -44,7 +44,7 @@ const Hero = () => {
                 </div>
             </div>
             <div className='hero-image'>
-                <img src={appImage} alt="" />
+                <img src={appImage} alt="Fashionbird app home screen" />
             </div>
 
         </div>

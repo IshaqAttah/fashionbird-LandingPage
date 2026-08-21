@@ -21,7 +21,7 @@ const Footer = () => {
                 </div>
 
                 <div className="socials">
-                    <button><ArrowUpIcon/></button>
+                    <button onClick={() => window.scrollTo({top: 0, behavior: 'smooth'})}><ArrowUpIcon/></button>
                     <div>
                         <img src={ig} alt="" />
                         <img src={X} alt="" />
