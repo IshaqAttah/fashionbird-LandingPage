@@ -1,4 +1,4 @@
-import { Heart, MapPin, Shirt, Sparkles, Tag, Zap } from 'lucide-react'
+import { Bell, Camera, RefreshCw, MapPin, ChartNoAxesColumn, Headphones } from 'lucide-react'
 import React from 'react'
 import '../../styles/vendorLandingPage/vendorFeatures.scss'
 
@@ -12,39 +12,59 @@ const VendorFeatures = () => {
             </div>
             <div className="feature-grid">
                 <div className='app-only'>
-                    <Tag className="feature-icon"/>
-                    <h3>App-only deals</h3>
-                    <p>Get exclusive discounts and flash sales only available on the mobile app.</p>
+                    <Camera className="feature-icon"/>
+                    <h3>Snap & upload products</h3>
+                    <p>Photograph your products with your phone camera and 
+                        publish them live to your store in under 3 minutes.
+                    </p>
+                    <button>Most used feature</button>
                 </div>
 
                 <div className="instant-checkout">
-                    <Zap className="feature-icon"/>
-                    <h3>Instant checkout</h3>
-                    <p>Save your address and payment details for one-tap ordering.</p>
+                    <Bell className="feature-icon"/>            
+                    <h3>Instant inventory alerts</h3>
+                    <p>Get notified the moment a product sells out or drops 
+                        below your minimum stock threshold — never miss. a restock.
+                    </p>
+                    <button>Real-time push alerts</button>
                 </div>
 
                 <div className="virtual-try-on">
-                    <Shirt className="feature-icon"/>
-                    <h3>Virtual Try-on</h3>
-                    <p>See how outfits look on your body before you buy</p>
+                    <ChartNoAxesColumn className="feature-icon"/>
+                    <h3>Sales analytics on the go</h3>
+                    <p>View your daily revenur, 
+                        top-selling products, and conversion rates from a clean mobile dashboard.
+                    </p>
+                    <button>Live data sync</button>
                 </div>
 
                 <div className="delivery-tracking">
                     <MapPin className="feature-icon"/>
-                    <h3>Live delivery tracking</h3>
-                    <p>Know exactly where your order is, minute by minute.</p>
+                    <h3>Live order & delivery tracking</h3>
+                    <p>See exactly where every customer order is in the 
+                        fulfillment pipeline and get courier status updates in real 
+                        time.
+                    </p>
+                    <button>GIG, DHL, Kwik integrated</button>
                 </div>
 
                 <div className="personal-wardrobe">
-                    <Heart className="feature-icon"/>
-                    <h3>Personal wardrobe</h3>
-                    <p>Save looks, build wishlists, and shop your saved styles later.</p>
+                    <RefreshCw className="feature-icon"/>
+                    <h3>Two-way web sync</h3>
+                    <p>Every change you make on mobile reflects instantly on 
+                        your Fashionbird web dashboard — no duplicate work, 
+                        ever.
+                    </p>
+                    <button>Auto-sync</button>
                 </div>
                 
                 <div className="ai-style">
-                    <Sparkles className="feature-icon"/>
-                    <h3>AI style assistant</h3>
-                    <p>Chat with our AI to get outfit recommendations tailored to you.</p>
+                    <Headphones className="feature-icon"/>
+                    <h3>Vendor suport in-app</h3>
+                    <p>Chat directly with the Fashionbird vendor support team 
+                        from inside the app without switching to email or web.
+                    </p>
+                    <button>Response under 2 hrs</button>
                 </div>
             </div>
         </div>

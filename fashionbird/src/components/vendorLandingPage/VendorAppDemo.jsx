@@ -1,13 +1,13 @@
 import React from 'react'
 import '../../styles/vendorLandingPage/vendorAppDemo.scss'
-import appDemo from '../../assets/appDemo.svg'
+import vendorDemoApp from '../../assets/vendorDemoApp.svg'
 
 const VendorAppDemo = () => {
   return (
     <>
         <div className="app-demo-row">
-            <h2>A closer look at the app</h2>
-            <img src={appDemo} alt="" />
+            <h2>A closer look at the vendor app</h2>
+            <img src={vendorDemoApp} alt="" />
         </div>
     </>
   )

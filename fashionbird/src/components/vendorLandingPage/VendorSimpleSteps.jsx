@@ -6,7 +6,7 @@ const VendorSimpleSteps = () => {
     <>
         <div className="simple-steps-row">
             <div className="header">
-                <p>3 SIMPLE STEPS</p>
+                <p> GETTING STARTED</p>
                 <h1>Download and start shopping in under <br /> 2 minutes</h1>
             </div>
 
