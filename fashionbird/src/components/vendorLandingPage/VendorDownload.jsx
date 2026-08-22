@@ -11,19 +11,14 @@ const Download = () => {
     <>
         <div className="download-row">
             <div className='download-writeup'>
-                <p className='get-the-app'>GET THE APP</p>
+                <p className='get-the-app'>Download the Vendor App</p>
                 <h1>
-                    Download Fashionbird. Fashion that 
-                    <br /> fits in your pocket.
+                    Scan. Log in. Start selling — from anywhere.
                 </h1>
                 <p className='free greyText'>
-                    Free to download. Exclusive app deals. Virtual Try-on. All yours.
+                    It's free for all Fashionbird vendors. Your store, your inventory, and your orders — always with you.
                 </p>
 
-                <div className="barcode-scan">
-                    <img src={barcode} alt="" className='barcode'/>
-                    <p className='greyText'>Scan to download</p>
-                </div>
 
                 <div className="apple-and-appstore">
                     <div className="apple">
@@ -44,8 +39,10 @@ const Download = () => {
                 </div>
             </div>
             <div className='download-image'>
-                <img src={downloadApp2} alt="" />
-                <img src={downloadApp1} alt="" className='image-two'/>
+                <div className="barcode-scan">
+                    <img src={barcode} alt="" className='barcode'/>
+                    <p className='greyText'>Scan to download</p>
+                </div>
             </div>
         </div>
     </>

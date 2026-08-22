@@ -11,7 +11,7 @@ const VendorFooter = () => {
             <div className='footer-grid'>
                 <div className="fashionbird">
                     <h2>Fashionbird</h2>
-                    <p className='greyText'>Fashion that fits your life.</p>
+                    <p className='greyText'>Your store, alway with you.</p>
                 </div>
 
                 <div className="policies greyText">

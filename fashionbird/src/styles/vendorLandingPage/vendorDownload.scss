@@ -21,13 +21,6 @@
             margin: 24px 0;
         }
 
-        .barcode-scan{
-            margin-bottom: 40px;
-            .barcode{
-                width: 160px;
-                margin: 8px 0;
-            }
-        }
 
         .greyText{
             color: #B0B0B0;
@@ -54,8 +47,13 @@
     }
 
     .download-image{
-        .image-two{
-            margin-left: -40px;
+        text-align: center;
+        .barcode-scan{
+            margin-bottom: 40px;
+            .barcode{
+                width: 60%;
+                margin: 8px 0;
+            }
         }
     }
 }
