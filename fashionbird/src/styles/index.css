@@ -1,0 +1,64 @@
+@import 'tailwindcss';
+@import url('../fonts.css');
+
+@theme {
+    --color-brand: #b63a27;
+    --color-brand-dark: #792414;
+    --color-cream: #fff6f4;
+    --color-ink: #151515;
+    --color-muted: #6f6a68;
+    --font-sans: "Neurial Grotesk";
+}
+
+:root {
+  font-family: "Neurial Grotesk";
+  color: #111;
+  background: #fff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+}
+
+button, a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+button {
+    cursor: pointer;
+}
+
+::selection {
+    background: #b63a27;
+    color: #fff;
+}
+
+.container-page {
+    width: min(1120px, calc(100% - 40px));
+    margin-inline: auto;
+}
+
+@media (max-width: 640px) {
+    .container-page{
+        width: min(100% - 28px, 1120px);
+    }
+}
+
+.phone-shadow{
+    box-shadow: 0 24px 55px rgba(0, 0, 0, .28);
+}
+
+.soft-shadow{
+    box-shadow: 0 12px 35px rgba(74, 29, 20, .08);
+}
