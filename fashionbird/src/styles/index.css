@@ -1,5 +1,5 @@
+@import url('fonts.css');
 @import 'tailwindcss';
-@import url('../fonts.css');
 
 @theme {
     --color-brand: #b63a27;
@@ -8,6 +8,15 @@
     --color-ink: #151515;
     --color-muted: #6f6a68;
     --font-sans: "Neurial Grotesk";
+}
+
+@utility bg-brand-gradient {
+  background: linear-gradient(
+    160deg,
+    #B03E2A,
+    #6A2519,
+    #511D13
+  );
 }
 
 :root {
@@ -29,6 +38,7 @@ html {
 body {
     margin: 0;
     min-width: 320px;
+    font-family: "Neurial Grotesk";
 }
 
 button, a {

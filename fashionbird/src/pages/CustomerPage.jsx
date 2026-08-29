@@ -1,4 +1,4 @@
-// import Navbar from "../components/Navbar";
+import Navbar from "../components/Navbar";
 import Button from "../components/Button";
 import MarqueeStrip from "../components/MarqueeStrip";
 import FeatureGrid from "../components/FeatureGrid";
@@ -8,13 +8,13 @@ import Steps from "../components/Steps";
 import DownloadCTA from "../components/DownloadCTA";
 import Footer from "../components/Footer";
 import StoreButtons from "../components/StoreButtons";
-import { shopperFeatures, shopperStats } from "../utils/data";
+import { customerFeatures, customerStats } from "../utils/data";
 import customerHero from '../assets/customerHero.svg'
 
 const CustomerPage = ({ mode, onModeChange }) => {
   return (
     <>
-      {/* <Navbar mode={mode} onModeChange={onModeChange} /> */}
+      <Navbar mode={mode} onModeChange={onModeChange} />
 
       <main>
 
@@ -23,16 +23,17 @@ const CustomerPage = ({ mode, onModeChange }) => {
           <div className="container-page flex min-h-[560px] items-center justify-between gap-10 py-14 lg:min-h-[620px]">
 
             <div className="max-w-xl">
-              <span className="inline-flex rounded-full bg-brand/10 px-3 py-1 text-[9px] font-bold text-brand">
+              <span className="inline-flex py-1 text-[9px] font-bold text-brand">
                 Nigeria's #1 Fashion App
               </span>
-              <h1 className="mt-5 text-4xl font-black leading-[1.05] tracking-tight sm:text-5xl lg:text-[60px]">
+              <h1 className="mt-5 text-4xl font-black leading-[1.05] tracking-tight sm:text-5xl lg:text-[48px]">
                 Fashion that fits your life
                 <br />
                 — shop smarter on the{" "}
-                <span className="text-brand">Fashionbird app.</span>
+                <span className="text-brand">Fashionbird </span>
+                app.
               </h1>
-              <p className="mt-5 max-w-lg text-sm leading-6 text-muted">
+              <p className="mt-5 max-w-lg text-sm leading-6 pr-26 text-muted">
                 Exclusive app-only deals, faster checkout, live delivery tracking,
                 and Virtual Try-On — all in your pocket.
               </p>
@@ -41,9 +42,10 @@ const CustomerPage = ({ mode, onModeChange }) => {
                 <StoreButtons light />
               </div>
 
-              <div className="mt-7 flex flex-wrap gap-x-6 gap-y-2 text-[9px] text-muted">
-                {shopperStats.map(([value, label]) => (
-                  <span key={value}>● {value} {label}</span>
+              <div className="mt-7 flex flex-wrap gap-4 items-center text-[8px] text-muted">
+                <span className="bg-green-500 h-2 w-2 rounded-full"></span>
+                {customerStats.map(([value, label]) => (
+                  <span key={value}> {value} {label}</span>
                 ))}
               </div>
             </div>
@@ -56,15 +58,7 @@ const CustomerPage = ({ mode, onModeChange }) => {
         </section>
         
         {/* Marquee */}
-        {/* <div className="overflow-hidden bg-brand py-2 text-[8px] font-semibold text-white">
-          <div className="flex min-w-max justify-around gap-10">
-            {["50,000+ App Downloads", "Virtual Try-On Feature", "Exclusive App Deals", "Fast Delivery", "4.9 Star Rating"].map((x) => (
-              <span key={x}>✦ {x}</span>
-            ))}
-          </div>
-        </div> */}
-
-        {/* <MarqueeStrip/> */}
+        <MarqueeStrip/>
 
         {/* Features section */}
         <section id="features" className="bg-white py-20">
@@ -74,7 +68,7 @@ const CustomerPage = ({ mode, onModeChange }) => {
               Everything a fashion lover needs, in one app.
             </h2>
             <div className="mt-10">
-              <FeatureGrid features={shopperFeatures} />
+              <FeatureGrid features={customerFeatures} />
             </div>
           </div>
         </section>

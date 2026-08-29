@@ -1,4 +1,4 @@
-import { Menu, X } from "lucide-react";
+import { Menu, Store, UsersRound, X } from "lucide-react";
 import { useState } from "react";
 import Button from "./Button";
 
@@ -19,31 +19,39 @@ export default function Navbar({ mode, onModeChange }) {
       ];
 
   return (
-    <header className="absolute inset-x-0 top-0 z-50 border-b border-black/5 bg-white/85 backdrop-blur-md">
+    <header className={`absolute inset-x-0 top-0 z-50 border-b border-black/5 backdrop-blur-md ${
+                !vendor ? "bg-white" : "bg-[rgba(0,0,0,0.5)]"
+              }`}>
       <div className="container-page flex h-[68px] items-center justify-between">
-        <a href="#" className="text-xl font-extrabold tracking-tight text-brand">
+        <div className="flex gap-[48px] items-center">
+          <a href="#" className={`text-xl font-extrabold tracking-tight ${
+                !vendor ? "text-brand" : "text-white"
+              }`}>
           Fashionbird
         </a>
 
-        <div className="hidden items-center gap-8 md:flex">
-          <div className="flex rounded-full bg-[#f3efed] p-1 text-[11px] font-semibold">
+          <div className={`flex rounded-full p-2 text-[11px] font-semibold ${
+                !vendor ? "bg-white" : "bg-[rgba(255,255,255,0.1)]"
+              }`}>
             <button
-              onClick={() => onModeChange("shopper")}
-              className={`rounded-full px-4 py-2 transition ${
-                !vendor ? "bg-white text-brand shadow-sm" : "text-[#8c8684]"
+              onClick={() => onModeChange("customer")}
+              className={`rounded-full px-4 py-2 transition flex gap-2 ${
+                !vendor ? "bg-white text-brand" : "text-[#8c8684]"
               }`}
             >
-              ♡ Customer
+              <UsersRound size={16}/> Customer
             </button>
             <button
               onClick={() => onModeChange("vendor")}
-              className={`rounded-full px-4 py-2 transition ${
+              className={`rounded-full px-4 py-2 transition flex gap-2 ${
                 vendor ? "bg-brand text-white shadow-sm" : "text-[#8c8684]"
               }`}
             >
-              ▣ For Vendors
+              <Store size={16}/> For Vendors
             </button>
           </div>
+        </div>
+        <div className="hidden items-center gap-8 md:flex">
 
           <nav className="flex items-center gap-6 text-xs text-[#6d6866]">
             {nav.map(([href, label]) => (
@@ -71,7 +79,7 @@ export default function Navbar({ mode, onModeChange }) {
         <div className="border-t border-black/5 bg-white px-5 py-5 md:hidden">
           <div className="mb-4 flex rounded-full bg-[#f3efed] p-1 text-xs font-semibold">
             <button
-              onClick={() => { onModeChange("shopper"); setOpen(false); }}
+              onClick={() => { onModeChange("customer"); setOpen(false); }}
               className={`flex-1 rounded-full px-3 py-2 ${!vendor ? "bg-white text-brand" : "text-[#8c8684]"}`}
             >
               Customer

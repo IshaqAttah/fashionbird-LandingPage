@@ -14,7 +14,7 @@ import {
   Zap,
 } from "lucide-react";
 
-export const shopperFeatures = [
+export const customerFeatures = [
   {
     icon: Tag,
     title: "App-only deals",
@@ -92,7 +92,7 @@ export const vendorStats = [
   ["98%", "Order sync accuracy"],
 ];
 
-export const shopperStats = [
+export const customerStats = [
   ["4.9★", "App Store rating"],
   ["50,000+", "Downloads"],
   ["Trusted", "by fashion lovers across Nigeria"],
