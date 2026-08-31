@@ -1,4 +1,6 @@
 import PhoneMockup from "./PhoneMockup";
+import appDemo1 from "../assets/appDemo.svg"
+import appDemo2 from "../assets/vendorDemoApp.svg"
 
 export default function PhoneShowcase({ vendor = false }) {
   const screens = vendor
@@ -13,15 +15,7 @@ export default function PhoneShowcase({ vendor = false }) {
         </h2>
 
         <div className="mt-10 flex items-end justify-center gap-3 sm:gap-5">
-          {screens.map((screen, index) => (
-            <PhoneMockup
-              key={`${screen}-${index}`}
-              variant={vendor ? "vendor" : "shopper"}
-              type={screen}
-              size={index === 2 ? "lg" : "sm"}
-              className={`shrink-0 ${index === 0 || index === 4 ? "hidden sm:block" : ""}`}
-            />
-          ))}
+          {vendor ? <img src={appDemo2}/> : <img src={appDemo1}/>}
         </div>
       </div>
     </section>

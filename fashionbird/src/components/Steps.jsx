@@ -30,7 +30,7 @@ export default function Steps({ vendor = false }) {
                 {number}
               </div>
               {index < 2 && (
-                <div className="absolute left-[58%] top-5 hidden h-px w-[84%] bg-black/10 md:block" />
+                <div className="absolute left-[100%] top-5 hidden h-px w-[12%] bg-black/10 md:block" />
               )}
               <h3 className="mt-5 text-sm font-extrabold">{title}</h3>
               <p className="mx-auto mt-2 max-w-[240px] text-xs leading-5 text-muted">{text}</p>

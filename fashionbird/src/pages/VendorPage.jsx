@@ -7,6 +7,9 @@ import Steps from "../components/Steps";
 import DownloadCTA from "../components/DownloadCTA";
 import Footer from "../components/Footer";
 import { vendorFeatures, vendorStats } from "../utils/data";
+import vendorHero from "../assets/vendorHero.svg"
+import heroBg from "../assets/vendorBG.svg"
+import MarqueeStrip from "../components/MarqueeStrip";
 
 export default function VendorPage({ mode, onModeChange }) {
   return (
@@ -14,14 +17,17 @@ export default function VendorPage({ mode, onModeChange }) {
       <Navbar mode={mode} onModeChange={onModeChange} />
 
       <main>
-        <section className="relative overflow-hidden bg-[#171717] pt-[68px] text-white">
+
+        {/* Hero Section */}
+        <section className="relative overflow-hidden bg-[#171717] pt-[68px] text-white"
+        style={{backgroundImage: `linear-gradient(rgba(26,26,26,0.9), rgba(26,26,26,0.9)), url(${heroBg})`}}>
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_75%_35%,rgba(182,58,39,.18),transparent_35%)]" />
           <div className="container-page relative flex min-h-[590px] items-center justify-between gap-10 py-14">
             <div className="max-w-xl">
               <span className="inline-flex rounded-full bg-brand/20 px-3 py-1 text-[9px] font-bold text-[#dc755e]">
                 Vendor Mobile Exclusive
               </span>
-              <h1 className="mt-5 text-4xl font-black leading-[1.05] tracking-tight sm:text-5xl lg:text-[58px]">
+              <h1 className="mt-5 text-4xl font-black leading-[1.05] tracking-tight sm:text-5xl lg:text-[48px]">
                 Manage your
                 <br />
                 Fashionbird store from
@@ -49,23 +55,25 @@ export default function VendorPage({ mode, onModeChange }) {
             </div>
 
             <div className="relative hidden min-w-[420px] justify-center lg:flex">
-              <div className="absolute h-[420px] w-[420px] rounded-full bg-brand/10 blur-3xl" />
-              <PhoneMockup variant="vendor" size="lg" type="dashboard" className="z-10" />
-              <PhoneMockup variant="vendor" size="md" type="products" className="absolute right-0 top-20 rotate-[5deg]" />
+              <img src={vendorHero} alt="" />
             </div>
           </div>
         </section>
 
+        {/* Marquee Strip */}
         <div className="bg-white py-2 text-center text-[8px] text-[#716966]">
-          <div className="container-page flex flex-wrap justify-between gap-2">
+          {/* <div className="container-page flex flex-wrap justify-between gap-2">
             <span>✓ Free for all Fashionbird vendors</span>
             <span>✓ Sync with your web dashboard in real time</span>
             <span>✓ Available on iOS and Android</span>
             <span>✓ No extra login required</span>
             <span>✓ Upload unlimited products</span>
-          </div>
+          </div> */}
+
+          <MarqueeStrip mode={mode}/>
         </div>
 
+        {/* Features Section */}
         <section id="features" className="bg-[#fff6f4] py-20">
           <div className="container-page">
             <p className="text-center text-[9px] font-bold uppercase tracking-widest text-brand">Why use the vendor app?</p>
@@ -78,8 +86,13 @@ export default function VendorPage({ mode, onModeChange }) {
           </div>
         </section>
 
+        {/* App Demo */}
         <PhoneShowcase vendor />
+
+        {/* Simple Steps */}
         <Steps vendor />
+
+        {/* Download App */}
         <DownloadCTA vendor />
       </main>
 

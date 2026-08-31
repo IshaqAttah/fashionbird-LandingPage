@@ -1,6 +1,10 @@
+import { ArrowUp } from 'lucide-react';
+import ig from '../assets/icons/Ig.svg'
+import X from '../assets/icons/X.svg'
+
 export default function Footer() {
   return (
-    <footer className="border-t border-white/5 bg-black text-white">
+    <footer className="border-t border-white/5 bg-black text-white  relative">
       <div className="container-page flex flex-col gap-6 py-8 sm:flex-row sm:items-center sm:justify-between">
         <div>
           <p className="text-lg font-extrabold">Fashionbird</p>
@@ -12,6 +16,19 @@ export default function Footer() {
           <a href="#" className="hover:text-white">Terms of Use</a>
           <a href="#" className="hover:text-white">Contact Us</a>
         </nav>
+
+        <div className='flex gap-5'>
+          <a href="https://www.instagram.com/">
+            <img src={ig} alt="" />
+          </a>
+          <a href="https://www.instagram.com/">
+            <img src={X} alt="" />
+          </a>
+
+          <button onClick={() => window.scrollTo({ top: 0, behavior: 'smooth'})} className='absolute -top-5 bg-brand p-2 rounded-[8px]'>
+            <ArrowUp/>
+          </button>
+        </div>
       </div>
 
       <div className="border-t border-white/5 py-4 text-center text-[8px] text-white/25">

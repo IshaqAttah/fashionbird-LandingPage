@@ -1,22 +1,65 @@
-import { Star } from 'lucide-react';
-import React from 'react'
+import { Star, Check } from 'lucide-react';
+import React, { useState } from 'react'
 
-const MarqueeStrip = () => {
-const marqueeItems = [
-      "50,000 App Downloads",
-      "Virtual Try-On Feature",
-      "Exclusive App Deals",
-      "Fast Delivery",
-      "4.9 Star Rating",
-    ];
-  const row = [...marqueeItems, ...marqueeItems, ...marqueeItems];
+const MarqueeStrip = ({mode}) => {
+
+  const customer = [
+    {
+      text: "50,000 App Downloads",
+      icon: Star,
+    },
+    {
+      text: "Virtual Try-On Feature",
+      icon: Star,
+    },
+    {
+      text: "Exclusive App Deals",
+      icon: Star,
+    },
+    {
+      text: "Fast Delivery",
+      icon: Star,
+    },
+    {
+      text: "4.9 Star Rating",
+      icon: Star,
+    },
+  ];
+
+  const vendor = [
+  {
+    text: "Free for all Fashionbird vendors",
+    icon: Check,
+  },
+  {
+    text: "Sync with your web dashboard in real time",
+    icon: Check,
+  },
+  {
+    text: "Available on iOS and Android",
+    icon: Check,
+  },
+  {
+    text: "No extra login required",
+    icon: Check,
+  },
+  {
+    text: "Upload unlimited products",
+    icon: Check,
+  },
+];
+
+const row = 
+    mode === 'customer' ? [...customer, ...customer, ...customer]
+    : [...vendor, ...vendor, ...vendor]
+
   return (
-    <div className="overflow-hidden py-3 bg-brand">
+    <div className={`overflow-hidden py-3 ${mode === 'customer' ? 'bg-brand' : 'bg-white text-black'}`}>
       <div className="flex gap-8 whitespace-nowrap animate-marquee">
-        {[...row, ...row].map((item, i) => (
-          <span key={i} className="flex items-center gap-1 text-sm font-semibold border-r-1 pr-6" style={{ color: "#ffe4d8" }}>
-            <Star size={13} fill="#ffe4d8" color="#ffe4d8" />
-            {item}
+        {[...row, ...row].map(({text, icon: Icon}, i ) => (
+          <span key={i} className="flex items-center gap-4 text-sm font-semibold border-r border-white/20 pr-6" style={{ color: "#ffe4d8" }}>
+            <Icon size={13} fill="#ffe4d8" color="#ffe4d8" />
+            {text}
           </span>
         ))}
       </div>

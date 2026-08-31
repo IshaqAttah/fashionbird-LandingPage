@@ -10,6 +10,7 @@ import Footer from "../components/Footer";
 import StoreButtons from "../components/StoreButtons";
 import { customerFeatures, customerStats } from "../utils/data";
 import customerHero from '../assets/customerHero.svg'
+import ourStory from '../assets/ourStory.svg'
 
 const CustomerPage = ({ mode, onModeChange }) => {
   return (
@@ -26,14 +27,14 @@ const CustomerPage = ({ mode, onModeChange }) => {
               <span className="inline-flex py-1 text-[9px] font-bold text-brand">
                 Nigeria's #1 Fashion App
               </span>
-              <h1 className="mt-5 text-4xl font-black leading-[1.05] tracking-tight sm:text-5xl lg:text-[48px]">
+              <h1 className="mt-5 text-3xl font-black leading-[1.05] tracking-tight sm:text-2xl lg:text-[48px]">
                 Fashion that fits your life
                 <br />
                 — shop smarter on the{" "}
                 <span className="text-brand">Fashionbird </span>
                 app.
               </h1>
-              <p className="mt-5 max-w-lg text-sm leading-6 pr-26 text-muted">
+              <p className="mt-5 max-w-lg text-sm leading-6 lg:pr-26 sm:pr-0 text-muted">
                 Exclusive app-only deals, faster checkout, live delivery tracking,
                 and Virtual Try-On — all in your pocket.
               </p>
@@ -58,7 +59,7 @@ const CustomerPage = ({ mode, onModeChange }) => {
         </section>
         
         {/* Marquee */}
-        <MarqueeStrip/>
+        <MarqueeStrip mode={mode}/>
 
         {/* Features section */}
         <section id="features" className="bg-white py-20">
@@ -81,10 +82,10 @@ const CustomerPage = ({ mode, onModeChange }) => {
           <div className="container-page grid items-center gap-10 lg:grid-cols-[1fr_420px]">
             <div>
               <p className="text-[9px] font-bold uppercase tracking-widest text-brand">Our story</p>
-              <h2 className="mt-3 max-w-xl text-3xl font-extrabold leading-tight">
-                Born in Africa. Built for every fashion lover.
+              <h2 className="mt-3 max-w-xl text-4xl font-extrabold leading-tight">
+                Born in <span className="text-brand">Africa.</span> Built for every fashion lover.
               </h2>
-              <p className="mt-5 max-w-xl text-sm leading-6 text-muted">
+              <p className="mt-5 max-w-xl text-sm pr-10 leading-6 text-muted">
                 Fashionbird was founded with one belief — that every African deserves access to premium,
                 culturally rooted fashion, delivered fast and styled perfectly for them.
               </p>
@@ -108,11 +109,8 @@ const CustomerPage = ({ mode, onModeChange }) => {
               </div>
             </div>
             
-            <div className="relative mx-auto h-[340px] w-full max-w-[400px]">
-              <div className="absolute inset-x-10 bottom-0 h-64 rounded-full bg-brand/10 blur-2xl" />
-              <div className="absolute bottom-4 left-20 h-56 w-32 rotate-[-4deg] rounded-[45%_45%_8%_8%] bg-[#1e1d1d]" />
-              <div className="absolute bottom-1 right-10 h-72 w-40 rounded-[45%_45%_12%_12%] bg-gradient-to-b from-[#6d3b2c] to-[#b98a72]" />
-              <div className="absolute bottom-0 left-8 h-40 w-24 rounded-[50%] bg-[#d3a084]" />
+            <div className="relative mx-auto w-full max-w-[400px]">
+              <img src={ourStory} alt="" className="self-center" />
             </div>
           </div>
         </section>

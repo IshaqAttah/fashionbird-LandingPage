@@ -28,22 +28,22 @@ export default function Navbar({ mode, onModeChange }) {
                 !vendor ? "text-brand" : "text-white"
               }`}>
           Fashionbird
-        </a>
+          </a>
 
-          <div className={`flex rounded-full p-2 text-[11px] font-semibold ${
+          <div className={`flex rounded-full p-2 text-[11px] sm:text-[8px] font-semibold ${
                 !vendor ? "bg-white" : "bg-[rgba(255,255,255,0.1)]"
               }`}>
             <button
               onClick={() => onModeChange("customer")}
-              className={`rounded-full px-4 py-2 transition flex gap-2 ${
+              className={`rounded-full px-4 py-2 transition flex items-center gap-2 ${
                 !vendor ? "bg-white text-brand" : "text-[#8c8684]"
               }`}
             >
-              <UsersRound size={16}/> Customer
+              <UsersRound className="w-3"/> Customer
             </button>
             <button
               onClick={() => onModeChange("vendor")}
-              className={`rounded-full px-4 py-2 transition flex gap-2 ${
+              className={`rounded-full px-4 py-2 transition flex items-center gap-2 ${
                 vendor ? "bg-brand text-white shadow-sm" : "text-[#8c8684]"
               }`}
             >
