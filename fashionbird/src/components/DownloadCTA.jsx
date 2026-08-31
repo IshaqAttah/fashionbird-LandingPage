@@ -7,7 +7,7 @@ import downloadApp1 from "../assets/downloadApp_1.svg"
 
 export default function DownloadCTA({ vendor = false }) {
   return (
-    <section id="download" className="bg-gradient-to-br from-[#241512] via-[#21100c] to-[#130b09] py-16 text-white">
+    <section id="download" className="bg-gradient-to-br from-[#511D13] via-[#6A2519] to-[#130b09] py-16 text-white">
       <div className="container-page flex flex-col items-center justify-between gap-10 md:flex-row">
         <div className="max-w-xl">
           <p className="text-[9px] font-bold uppercase tracking-widest text-[#db765f]">

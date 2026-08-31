@@ -69,7 +69,7 @@ const CustomerPage = ({ mode, onModeChange }) => {
               Everything a fashion lover needs, in one app.
             </h2>
             <div className="mt-10">
-              <FeatureGrid features={customerFeatures} />
+              <FeatureGrid features={customerFeatures} mode={mode} />
             </div>
           </div>
         </section>
@@ -78,7 +78,7 @@ const CustomerPage = ({ mode, onModeChange }) => {
         <PhoneShowcase />
 
         {/* Our story section */}
-        <section id="story" className="bg-[#fff6f4] py-20">
+        <section id="story" className="bg-[#FDF4F3] py-20">
           <div className="container-page grid items-center gap-10 lg:grid-cols-[1fr_420px]">
             <div>
               <p className="text-[9px] font-bold uppercase tracking-widest text-brand">Our story</p>

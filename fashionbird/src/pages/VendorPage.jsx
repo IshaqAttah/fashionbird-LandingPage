@@ -74,14 +74,14 @@ export default function VendorPage({ mode, onModeChange }) {
         </div>
 
         {/* Features Section */}
-        <section id="features" className="bg-[#fff6f4] py-20">
+        <section id="features" className="bg-[#FDF4F3] py-20">
           <div className="container-page">
             <p className="text-center text-[9px] font-bold uppercase tracking-widest text-brand">Why use the vendor app?</p>
             <h2 className="mx-auto mt-2 max-w-xl text-center text-2xl font-extrabold leading-tight sm:text-3xl">
               Everything you do on desktop — now in your pocket.
             </h2>
             <div className="mt-10">
-              <FeatureGrid features={vendorFeatures} />
+              <FeatureGrid features={vendorFeatures} mode={mode} />
             </div>
           </div>
         </section>
