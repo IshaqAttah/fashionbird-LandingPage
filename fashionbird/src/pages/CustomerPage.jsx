@@ -20,7 +20,7 @@ const CustomerPage = ({ mode, onModeChange }) => {
       <main>
 
         {/* Hero page */}
-        <section className="overflow-hidden bg-[#fff6f4] pt-[68px]">
+        <section className="overflow-hidden bg-[#FDF4F3] pt-[68px]">
           <div className="container-page flex min-h-[560px] items-center justify-between gap-10 py-14 lg:min-h-[620px]">
 
             <div className="max-w-xl">

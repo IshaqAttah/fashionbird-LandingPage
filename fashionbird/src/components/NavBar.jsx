@@ -23,19 +23,19 @@ export default function Navbar({ mode, onModeChange }) {
                 !vendor ? "bg-white" : "bg-[rgba(0,0,0,0.5)]"
               }`}>
       <div className="container-page flex h-[68px] items-center justify-between">
-        <div className="flex gap-[48px] items-center">
-          <a href="#" className={`text-xl font-extrabold tracking-tight ${
+        <div className="flex sm:gap-0 md:gap-[48px] items-center">
+          <a href="#" className={`text-sm md:text-xl font-extrabold tracking-tight ${
                 !vendor ? "text-brand" : "text-white"
               }`}>
           Fashionbird
           </a>
 
-          <div className={`flex rounded-full p-2 text-[11px] sm:text-[8px] font-semibold ${
+          <div className={`flex rounded-full p-2 text-[8px] md:text-[11px] font-semibold ${
                 !vendor ? "bg-white" : "bg-[rgba(255,255,255,0.1)]"
               }`}>
             <button
               onClick={() => onModeChange("customer")}
-              className={`rounded-full px-4 py-2 transition flex items-center gap-2 ${
+              className={`rounded-full px-4 py-2 transition flex items-center gap-1 md:gap-2 ${
                 !vendor ? "bg-white text-brand" : "text-[#8c8684]"
               }`}
             >
@@ -43,7 +43,7 @@ export default function Navbar({ mode, onModeChange }) {
             </button>
             <button
               onClick={() => onModeChange("vendor")}
-              className={`rounded-full px-4 py-2 transition flex items-center gap-2 ${
+              className={`rounded-full px-4 py-2 transition flex items-center gap-1 ${
                 vendor ? "bg-brand text-white shadow-sm" : "text-[#8c8684]"
               }`}
             >

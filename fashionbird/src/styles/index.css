@@ -2,11 +2,11 @@
 @import 'tailwindcss';
 
 @theme {
-    --color-brand: #b63a27;
+    --color-brand: #C1442E;
     --color-brand-dark: #792414;
     --color-cream: #fff6f4;
     --color-ink: #151515;
-    --color-muted: #6f6a68;
+    --color-muted: #B0B0B0;
     --font-sans: "Neurial Grotesk";
 }
 

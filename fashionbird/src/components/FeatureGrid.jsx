@@ -1,10 +1,10 @@
 export default function FeatureGrid({ features }) {
   return (
-    <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+    <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 ">
       {features.map(({ icon: Icon, title, text, tag }) => (
         <article
           key={title}
-          className="rounded-xl border border-black/[0.03] bg-[#fffaf9] p-5 soft-shadow transition hover:-translate-y-1 hover:shadow-lg"
+          className="rounded-xl bg-[#FDF4F3] p-10 transition hover:-translate-y-1 hover:shadow-lg"
         >
           <div className="mb-4 flex h-9 w-9 items-center justify-center rounded-lg bg-brand-gradient text-white">
             <Icon size={17} strokeWidth={2} />

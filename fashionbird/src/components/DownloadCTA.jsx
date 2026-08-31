@@ -35,15 +35,17 @@ export default function DownloadCTA({ vendor = false }) {
           </div>
         </div>
 
-        {vendor ? 
-        <div className="mt-5">
+        <div className="hidden md:block">
+          {vendor ? 
+          <div className="mt-5">
             <img src={barcode} alt="Scan bar code to download" className="w-[250px]"/>
             <p className="text-[12px] pt-2 text-center">Scan to download</p>
           </div> : 
-        <div className="flex items-end gap-4 sm:hidden">
-          <img src={downloadApp2} alt="" className="ml-10 -mr-5 sm:"/>
-          <img src={downloadApp1} alt="" className="-ml-10 sm:w-full sm:ml-0"/>
-        </div>}
+          <div className="flex justify-center max-w-xl">
+            <img src={downloadApp2} alt="" className=" -mr-5 w-[230px]"/>
+            <img src={downloadApp1} alt="" className="-ml-5 w-[230px]"/>
+          </div>}
+        </div>
       </div>
     </section>
   );
