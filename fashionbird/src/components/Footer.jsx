@@ -18,10 +18,12 @@ export default function Footer() {
         </nav>
 
         <div className='flex gap-5'>
-          <a href="https://www.instagram.com/">
+          <a href="https://www.instagram.com/" 
+          target='_blank' rel="noopener noreferrer">
             <img src={ig} alt="" />
           </a>
-          <a href="https://www.instagram.com/">
+          <a href="https://www.x.com/"
+          target='_blank' rel='noopener noreferrer'>
             <img src={X} alt="" />
           </a>
 
