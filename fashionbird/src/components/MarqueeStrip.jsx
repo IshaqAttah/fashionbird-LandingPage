@@ -57,8 +57,8 @@ const row =
     <div className={`overflow-hidden py-3 ${mode === 'customer' ? 'bg-brand' : 'bg-white text-black'}`}>
       <div className="flex gap-8 whitespace-nowrap animate-marquee">
         {[...row, ...row].map(({text, icon: Icon}, i ) => (
-          <span key={i} className="flex items-center gap-4 text-sm font-semibold border-r border-white/20 pr-6" style={{ color: "#FDF4F3" }}>
-            <Icon size={13} fill="#ffe4d8" color="#ffe4d8" />
+          <span key={i} className={`flex items-center gap-4 text-sm border-r border-white/20 pr-6 ${mode === 'customer' ? 'text-[#ffe4d8]' : 'text-[#000]'}`}>
+            <Icon size={16} fill={`${mode === 'customer' ? "#ffe4d8" : '#C1442E'}`} color={`${mode === 'customer' ? "#ffe4d8" : '#C1442E'}`} />
             {text}
           </span>
         ))}
