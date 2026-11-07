@@ -19,6 +19,79 @@
   );
 }
 
+/*  */
+@utility animate-fade-up {
+    animation: fade-up 1000ms ease-out both;
+}
+
+@utility animate-fade-in {
+    animation: fade-in 1000ms ease-out both;
+}
+
+@utility animate-scale-in {
+    animation: scale-in 800ms ease-out both;
+}
+
+@utility animation-delay-200{
+    animation-delay: 200ms;
+}
+
+@utility animation-delay-400{
+    animation-delay: 400ms;
+}
+
+/* Users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    .reveal-motion {
+        transition: none !important;
+    }
+}
+
+/* Fade an element upward into view */
+@keyframes fade-up {
+    from{
+        opacity: 0;
+        transform: translateY(24px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Make an element gradually appear */
+@keyframes fade-in {
+    from{
+        opacity: 0;
+    }
+    to{
+
+        opacity: 1;
+    }
+}
+
+/* Make an element appear while growing slightly */
+@keyframes scale-in {
+    from{
+        opacity: 0;
+        transform: scale(0.96);
+    }
+    to{
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+
 :root {
   font-family: "Neurial Grotesk";
   color: #111;

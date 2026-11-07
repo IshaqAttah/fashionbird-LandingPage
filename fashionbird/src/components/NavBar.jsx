@@ -19,7 +19,7 @@ export default function Navbar({ mode, onModeChange }) {
       ];
 
   return (
-    <header className={`absolute inset-x-0 top-0 z-50 border-b border-black/5 backdrop-blur-md ${
+    <header className={`absolute animate-fade-up inset-x-0 top-0 z-50 border-b border-black/5 backdrop-blur-md ${
                 !vendor ? "bg-white" : "bg-[rgba(0,0,0,0.5)]"
               }`}>
       <div className="container-page flex h-[68px] items-center justify-between">

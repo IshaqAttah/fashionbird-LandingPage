@@ -24,26 +24,26 @@ const CustomerPage = ({ mode, onModeChange }) => {
           <div className="container-page flex min-h-[560px] items-center justify-between gap-10 py-14 lg:min-h-[620px]">
 
             <div className="max-w-xl">
-              <span className="inline-flex py-1 text-[9px] font-bold text-brand">
+              <span className="animate-fade-in inline-flex py-1 text-[9px] font-bold text-brand">
                 Nigeria's #1 Fashion App
               </span>
-              <h1 className="mt-5 text-3xl font-black leading-[1.05] tracking-tight sm:text-2xl lg:text-[48px]">
+              <h1 className="animate-fade-up mt-5 text-3xl font-black leading-[1.05] tracking-tight sm:text-2xl lg:text-[48px]">
                 Fashion that fits your life
                 <br />
                 — shop smarter on the{" "}
                 <span className="text-brand">Fashionbird </span>
                 app.
               </h1>
-              <p className="mt-5 max-w-lg text-sm leading-6 lg:pr-26 sm:pr-0 text-muted">
+              <p className="animate-fade-in animation-delay-400 mt-5 max-w-lg text-sm leading-6 lg:pr-26 sm:pr-0 text-muted">
                 Exclusive app-only deals, faster checkout, live delivery tracking,
                 and Virtual Try-On — all in your pocket.
               </p>
 
-              <div className="mt-6">
+              <div className="animate-scale-in animation-delay-400 mt-6">
                 <StoreButtons light />
               </div>
 
-              <div className="mt-7 flex flex-wrap gap-4 items-center text-[8px] text-muted">
+              <div className="animate-fade-in animation-delay-400 mt-7 flex flex-wrap gap-4 items-center text-[8px] text-muted">
                 <span className="bg-green-500 h-2 w-2 rounded-full"></span>
                 {customerStats.map(([value, label]) => (
                   <span key={value}> {value} {label}</span>
@@ -51,7 +51,7 @@ const CustomerPage = ({ mode, onModeChange }) => {
               </div>
             </div>
 
-            <div className="relative hidden min-w-[420px] justify-center lg:flex">
+            <div className="animate-scale-in relative hidden min-w-[420px] justify-center lg:flex">
               <div className="absolute h-[390px] w-[390px] rounded-full bg-brand/10 blur-3xl" />
               <img src={customerHero} alt=""/>
             </div>
